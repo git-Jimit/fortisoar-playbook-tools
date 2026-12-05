@@ -19,6 +19,19 @@ reliable on large playbooks.
 | `extract_connector_configs.py` | Lists every connector config, version and operation, picklist uuid and sub-playbook reference in an export from your instance | `reference/conventions.md`, "Connector configuration" |
 | `pdf_report_engine.py` | Draws an A4 PDF inside a FortiSOAR Code Snippet step, with no PDF library, and attaches it to the record | `reference/reports.md` |
 
+## FortiSIEM attribute list
+
+`fortisiem_event_attributes.csv` is the full list of 7,030 FortiSIEM event
+attributes, with four columns: `name`, `displayName`, `valueType` and
+`description`. Use it to map a display name from the FortiSIEM event view
+(for example `Source Host Name`) to the attribute name a query needs, or to
+check an attribute's type.
+
+The skill carries only the attribute names
+(`reference/fortisiem_event_attributes.txt`), which is enough to confirm that a
+name is valid. The full list lives here because the Claude plugin directory
+limits a plugin's text to 500 KiB.
+
 ## Usage
 
 Python 3 only. `jinja2` is optional: if it is installed, the validator also
